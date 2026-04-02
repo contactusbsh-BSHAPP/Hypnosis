@@ -1,0 +1,131 @@
+:root {
+  --hypno-primary: #1b8a90;
+  --astro-primary: #d35400;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.signup-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Theme Backgrounds */
+.hypno-theme { background: linear-gradient(135deg, #000 0%, #0d2e2c 100%); --theme: var(--hypno-primary); }
+.astro-theme { background: linear-gradient(135deg, #000 0%, #2c1a0d 100%); --theme: var(--astro-primary); }
+
+.bg-blur-orbs .orb {
+  position: absolute; width: 300px; height: 300px;
+  filter: blur(80px); border-radius: 50%; opacity: 0.2;
+}
+.o-1 { top: -100px; right: -50px; background: var(--theme); }
+.o-2 { bottom: -100px; left: -50px; background: #6366f1; }
+
+.signup-container {
+  width: 100%; max-width: 420px; z-index: 10; padding: 20px;
+}
+
+.form-header {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;
+}
+
+.back-circle {
+  width: 40px; height: 40px; border-radius: 50%; border: none;
+  background: rgba(255,255,255,0.1); color: #fff; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.logo-small { width: 140px; }
+
+.form-card {
+  background: #fff; border-radius: 30px; padding: 40px 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.headline h1 { font-size: 24px; color: #1a1a1a; margin-bottom: 5px; font-weight: 700; }
+.headline p { font-size: 14px; color: #777; margin-bottom: 30px; }
+
+.input-grid { display: flex; flex-direction: column; gap: 15px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.input-box, .phone-group {
+  position: relative; background: #f8f9fa;
+  border-radius: 12px; border: 1.5px solid #eee; transition: var(--transition);
+}
+
+.input-box:focus-within, .phone-group:focus-within {
+  border-color: var(--theme); background: #fff; box-shadow: 0 0 0 4px rgba(0,0,0,0.03);
+}
+
+.input-box.err { border-color: #ff4d4d; }
+
+input {
+  width: 100%; padding: 12px 15px; border: none; background: transparent;
+  outline: none; font-size: 14px; color: #333;
+}
+
+/* Phone Dropdown Styles */
+.phone-group { display: flex; align-items: center; }
+.cc-selector {
+  padding: 0 12px; border-right: 1.5px solid #eee; 
+  cursor: pointer; display: flex; gap: 5px; font-size: 13px; font-weight: 600;
+}
+.cc-dropdown {
+  position: absolute; top: 55px; left: 0; width: 220px;
+  background: #fff; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  list-style: none; padding: 8px 0; z-index: 100;
+}
+.cc-dropdown li { padding: 10px 15px; cursor: pointer; font-size: 13px; transition: 0.2s; }
+.cc-dropdown li:hover { background: #f1f1f1; color: var(--theme); }
+
+/* Password Strength */
+.pass-box { position: relative; }
+.pass-box button {
+  position: absolute; right: 15px; top: 12px; background: none; border: none; color: #999; cursor: pointer;
+}
+.strength-indicator { margin: 8px 15px; }
+.bar { height: 4px; background: #eee; border-radius: 2px; overflow: hidden; margin-bottom: 4px; }
+.fill { height: 100%; width: 0; transition: width 0.3s; }
+.fill.s-1 { width: 25%; background: #ff4d4d; }
+.fill.s-2 { width: 50%; background: #ffa500; }
+.fill.s-3 { width: 75%; background: #ffcc00; }
+.fill.s-4 { width: 100%; background: #2ecc71; }
+.label-s { font-size: 10px; font-weight: 600; text-transform: uppercase; }
+
+/* Submit Button */
+.btn-submit {
+  width: 100%; padding: 15px; margin-top: 25px; border: none;
+  border-radius: 15px; background: var(--theme); color: #fff;
+  font-weight: 700; font-size: 16px; cursor: pointer; transition: var(--transition);
+}
+.btn-submit:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.btn-submit.success { background: #2ecc71; font-size: 22px; }
+
+.bottom-txt { text-align: center; font-size: 14px; margin-top: 20px; color: #666; }
+.bottom-txt span { color: var(--theme); font-weight: 700; cursor: pointer; }
+
+/* Spinner */
+.spinner {
+  width: 20px; height: 20px; border: 3px solid rgba(255,255,255,0.3);
+  border-top-color: #fff; border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 480px) {
+  .form-card { padding: 30px 20px; }
+  .row { grid-template-columns: 1fr; }
+}
+.form-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo-small {
+  width: 150px;
+}

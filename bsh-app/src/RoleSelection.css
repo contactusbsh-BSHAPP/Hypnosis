@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-teal: #1b8a90;
+    --text-gray: #6b7280;
+    --border-light: #e5e7eb;
+    --bg-soft: #09a99f0a;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-soft);
+}
+
+.role-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.role-card {
+    background: #ffffff;
+    padding: 40px 24px;
+    border-radius: 28px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(27, 138, 144, 0.15);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.main-logo {
+    width: 180px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.role-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-gray);
+    margin-bottom: 32px;
+    letter-spacing: 0.3px;
+}
+
+/* Options Styling */
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.role-option-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    border-radius: 16px;
+    border: 1px solid var(--border-light);
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-inner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.role-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.role-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #111827;
+    letter-spacing: 0.5px;
+}
+
+.arrow-icon {
+    color: #9ca3af;
+    font-size: 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Button Hover State */
+.role-option-btn:hover {
+    border-color: var(--primary-teal);
+    background: #f0f9fa;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(27, 138, 144, 0.1);
+}
+
+.role-option-btn:hover .arrow-icon {
+    transform: translateX(5px);
+    color: var(--primary-teal);
+}
+
+/* Divider Styling */
+.custom-divider {
+    position: relative;
+    margin: 35px 0;
+    display: flex;
+    align-items: center;
+}
+
+.custom-divider::before {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border-light);
+}
+
+.custom-divider span {
+    padding: 0 15px;
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.custom-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border-light);
+}
+
+/* Social Footer */
+.social-footer {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.social-action-btn {
+    flex: 1;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    background: #fff;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.social-action-btn:hover {
+    background: #f9fafb;
+    border-color: #d1d5db;
+    transform: scale(1.02);
+}
+
+.social-action-btn img {
+    height: 22px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Mobile Specific */
+@media (max-width: 480px) {
+    .role-card {
+        padding: 30px 18px;
+        border-radius: 24px;
+    }
+    .role-title {
+        font-size: 14px;
+    }
+}

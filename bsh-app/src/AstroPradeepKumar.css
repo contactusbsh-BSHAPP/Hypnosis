@@ -1,0 +1,150 @@
+/* GLOBAL SETTINGS */
+.astro-page {
+  min-height: 100vh;
+  background: #fffcf9;
+  font-family: 'Poppins', sans-serif;
+  padding-bottom: 70px; /* Space for bottom nav on mobile */
+}
+
+/* HEADER */
+.astro-header {
+  background: linear-gradient(90deg, #d35400, #ff7a00);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.logo-img {
+  height: 45px;
+  width: auto;
+}
+
+.profile-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.5);
+  object-fit: cover;
+}
+
+.menu-icon {
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+.main-heading {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #2d3436;
+}
+
+.highlight {
+  color: #ff6a00;
+}
+
+.tagline {
+  background: #ffeeda;
+  padding: 6px 15px;
+  border-radius: 50px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: #b35400;
+}
+
+.desc {
+  font-size: 16px;
+  color: #555;
+  max-width: 500px;
+}
+
+/* BUTTONS */
+.action-btns {
+  display: flex;
+  gap: 15px;
+}
+
+.kundli-btn, .consult-btn {
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: transform 0.2s;
+  border: none;
+}
+
+.kundli-btn {
+  background: #ffc107;
+  color: #000;
+}
+
+.consult-btn {
+  background: #ff6a00;
+  color: #fff;
+}
+
+.hero-img {
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  max-height: 450px;
+}
+
+/* BOTTOM NAVIGATION */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: white;
+  box-shadow: 0 -2px 15px rgba(0,0,0,0.08);
+  padding: 10px 0;
+  justify-content: space-around;
+  z-index: 1000;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 11px;
+  color: #888;
+}
+
+.nav-item svg {
+  font-size: 20px;
+  margin-bottom: 2px;
+}
+
+.nav-item.active {
+  color: #ff6a00;
+}
+
+/* RESPONSIVE DESIGN (MOBILE & TABLET) */
+@media (max-width: 991px) {
+  .main-heading {
+    font-size: 2.2rem;
+  }
+  
+  .action-btns {
+    flex-direction: column;
+  }
+
+  .desc {
+    margin: 0 auto;
+  }
+}
+button.btn.hypnosis-btn.d-none.d-md-block {
+    border: 1px solid #ffff;
+    color: #fff;
+    border-radius: 22px;
+}
+@media (min-width: 992px) {
+  .astro-page {
+    padding-bottom: 0; /* No bottom nav space needed on laptop */
+  }
+  
+  .hero-container {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
